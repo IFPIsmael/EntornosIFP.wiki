@@ -4,4 +4,4 @@ El juego consiste en un puzle en el que hay que ir colocando piezas que van caye
 
 ![](https://personales.unican.es/blancobc/apuntesvj/_images/tetris.png)
 
-[Lo básico de Tetris](https://github.com/IFPIsmael/EntornosIFP/wiki/Implementaciones-de-como-ser%C3%ADa-un-tetris-hecho-en-JAVA)
+[Lo básico de Tetris](https://github.com/IFPIsmael/EntornosIFP/wiki/Lo-b%C3%A1sico)
